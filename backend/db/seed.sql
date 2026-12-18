@@ -13,10 +13,10 @@ INSERT INTO album (id, title, id_artist) VALUES
     (2,'My World 2.0', 2),
     (3,'Sinto Tudo, Sinto Nada', 3);
 
-INSERT INTO music (id,name, duration_seconds, id_album, genre, id_artist, cover) VALUES
-    (1, 'Camomila', 203, 1, 'Trap', 1, 'backend/covers/invasor.jpg'),
-    (2,  'Baby', 214, 2, 'Pop', 2, 'backend/covers/myworld2.jpg'),
-    (3,  'Sinto tudo, sinto nada', 180, 3, 'Indie', 3,'backend/covers/sintotudosintonada.jpg' );
+INSERT INTO music (id,name, duration_seconds, id_album, genre, id_artist, cover, link) VALUES
+    (1, 'Camomila', 203, 1, 'Trap', 1, 'backend/covers/invasor.jpg', 'https://youtu.be/hq8Iady_TKY?si=n6k_g2-uxMEM4YZD'),
+    (2,  'Baby', 214, 2, 'Pop', 2, 'backend/covers/myworld2.jpg', 'https://youtu.be/kffacxfA7G4?si=8y_yZXuvBADJeGRh'),
+    (3,  'Sinto tudo, sinto nada', 180, 3, 'Indie', 3,'backend/covers/sintotudosintonada.jpg', 'https://youtu.be/6LozRFrFwwA?si=CfT5lFivOZ70wK9a' );
 
 INSERT INTO music_history (id_history, id_user, id_music) VALUES
     (1, 1 ,3),

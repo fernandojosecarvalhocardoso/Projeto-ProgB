@@ -13,3 +13,6 @@ ALTER TABLE music
 ADD CONSTRAINT fk_music_artist
 FOREIGN KEY (id_artist)
 REFERENCES artist(id);
+
+ALTER TABLE music
+ADD link TEXT;
